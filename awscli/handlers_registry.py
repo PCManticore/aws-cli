@@ -577,6 +577,9 @@ PLUGIN_REGISTRY = {
     'building-command-table.assurance': [
         ('awscli.customizations.removals', 'register_removals')
     ],
+    'building-command-table.athena': [
+        ('awscli.customizations.athena', 'register')
+    ],
     'building-command-table.bedrock-agent-runtime': [
         ('awscli.customizations.removals', 'register_removals')
     ],
